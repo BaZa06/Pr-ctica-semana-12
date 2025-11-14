@@ -1,0 +1,8 @@
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 12\Lunes\Ejermcicio 1 grafos\bin\Debug\Ejercicio 1.exe.config
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 12\Lunes\Ejermcicio 1 grafos\bin\Debug\Ejercicio 1.exe
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 12\Lunes\Ejermcicio 1 grafos\bin\Debug\Ejercicio 1.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 12\Lunes\Ejermcicio 1 grafos\obj\Debug\Ejermcicio 1 grafos.csproj.AssemblyReference.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 12\Lunes\Ejermcicio 1 grafos\obj\Debug\Ejermcicio 1 grafos.csproj.CoreCompileInputs.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 12\Lunes\Ejermcicio 1 grafos\obj\Debug\Ejercicio 1.exe
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 12\Lunes\Ejermcicio 1 grafos\obj\Debug\Ejercicio 1.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 12\Lunes\Ejermcicio 1 grafos\obj\Debug\Ejercicio 1.exe.config
